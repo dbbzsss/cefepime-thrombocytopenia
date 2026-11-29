@@ -37,6 +37,6 @@ The primary MIMIC-IV comparison uses propensity-score overlap weighting and comp
 
 Author order and affiliations in [`CITATION.cff`](CITATION.cff) were transcribed from the final submission manuscript. The corresponding-author email is included there as listed in that manuscript. No ORCID or DOI has been added because none was verified for this code release. A version-specific software DOI can only be added after a real Zenodo record is created.
 
-## License status
+## License
 
-`LICENSE` is a no-redistribution placeholder pending the authors' written license decision. This preview does not grant an open-source license and must not be made public until the authors confirm the license and publication scope.
+This code is released under the MIT License. Copyright holders: Haiyan Liu, Xiangdong Shen, and Qin Lu. The license applies to the code and documentation in this repository; it does not grant access to or redistribution rights for MIMIC-IV or eICU data.

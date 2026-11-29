@@ -1,6 +1,6 @@
-# Public code preview QA
+# Public code release QA
 
-Status: **pushed to a Private GitHub repository for pre-publication review; not Public; no Release or DOI**.
+Status: **pre-release QA for the requested public repository; GitHub Release and Zenodo DOI are pending**.
 
 ## Source and completeness
 
@@ -23,8 +23,8 @@ Status: **pushed to a Private GitHub repository for pre-publication review; not 
 
 - README title, data versions, execution order, access restrictions, and “not one-command end-to-end reproduction” limitation checked.
 - Citation authors and order were checked against the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu; no ORCID was invented. The manuscript-listed corresponding-author email is included in CITATION.cff and `.zenodo.json` as specified for this repository.
-- License choice is pending written author confirmation. `LICENSE` remains a no-redistribution placeholder; `.zenodo.json` and CITATION.cff omit a license and DOI until confirmed/created.
-- GitHub CLI 2.106.0 is installed and `gh auth status` verified account `dbbzsss`. The candidate path returned 404 before creation. The repository is Private at https://github.com/dbbzsss/cefepime-thrombocytopenia; all 72 tracked files are on `main`, and the pushed branch was verified to match local `main`. No force-push was used. The repository is not Public and has no Release or Zenodo record.
+- The user confirmed that all authors/rights holders agree to public code distribution under the MIT License. The standard MIT text is included in `LICENSE`, `CITATION.cff` uses SPDX identifier `MIT`, and `.zenodo.json` uses Zenodo's lowercase license identifier `mit`. No DOI is prefilled.
+- GitHub CLI 2.106.0 is installed and `gh auth status` verified account `dbbzsss`. The repository is https://github.com/dbbzsss/cefepime-thrombocytopenia; all 72 tracked files are on `main`, and the pushed branch was verified to match local `main`. No force-push was used. Live repository visibility and release/Zenodo status are recorded in the external release report.
 - Syntax checks and code/file scans do not demonstrate end-to-end statistical reproduction.
 
 ## Repository formatting

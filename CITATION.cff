@@ -3,6 +3,7 @@ message: "If you use this software, please cite the manuscript and the versioned
 title: "Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults — analysis code"
 type: software
 version: 1.0.0
+license: MIT
 abstract: >-
   Analytic code supporting comparative platelet safety analyses of cefepime in
   hospitalized adults using MIMIC-IV and eICU data, including the submitted
