@@ -1,6 +1,6 @@
 # Public code preview QA
 
-Status: **local preview only; not published**.
+Status: **pushed to a Private GitHub repository for pre-publication review; not Public; no Release or DOI**.
 
 ## Source and completeness
 
@@ -22,9 +22,9 @@ Status: **local preview only; not published**.
 ## Metadata and limits
 
 - README title, data versions, execution order, access restrictions, and “not one-command end-to-end reproduction” limitation checked.
-- Citation authors and order were checked against the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu; no ORCID was invented. The manuscript-listed corresponding-author email is included in CITATION.cff for author review.
+- Citation authors and order were checked against the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu; no ORCID was invented. The manuscript-listed corresponding-author email is included in CITATION.cff and `.zenodo.json` as specified for this repository.
 - License choice is pending written author confirmation. `LICENSE` remains a no-redistribution placeholder; `.zenodo.json` and CITATION.cff omit a license and DOI until confirmed/created.
-- GitHub CLI is not installed, so `gh auth status` was unavailable. A read-only browser check is documented in the accompanying prepublication report; no remote repository, commit, release, or Zenodo record was created.
+- GitHub CLI 2.106.0 is installed and `gh auth status` verified account `dbbzsss`. The candidate path returned 404 before creation. The repository is now Private at https://github.com/dbbzsss/cefepime-thrombocytopenia; 72 files were pushed to `main` at commit `7603ad9eb672cf9c90ca7b03f7885b6477018115`, matching the local commit. No force-push was used. The repository is not Public and has no Release or Zenodo record.
 - Syntax checks and code/file scans do not demonstrate end-to-end statistical reproduction.
 
 ## Repository formatting
