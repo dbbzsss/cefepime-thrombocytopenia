@@ -1,0 +1,54 @@
+# Patient-level and source database files
+*.parquet
+*.feather
+*.arrow
+*.pkl
+*.pickle
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.dta
+*.sas7bdat
+*.sav
+*.rds
+**/raw/
+**/raw_data/
+**/patient_level/
+**/patient_level_*/
+**/private_data/
+**/restricted_data/
+**/database_dumps/
+
+# Credentials and local environment configuration
+.env
+.env.*
+!.env.example
+**/*credentials*
+**/*secret*
+**/*token*
+**/*password*
+
+# Local outputs, caches, and temporary files
+**/analysis_outputs/
+**/local_outputs/
+**/scratch/
+**/cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Export archives are generated outside the repository preview
+*.zip
+*.tar
+*.tar.gz

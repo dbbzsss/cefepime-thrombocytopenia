@@ -1,0 +1,7 @@
+# Statistical methods represented in the code
+
+The project is observational and uses active-comparator, new-user analyses. The main MIMIC-IV treatment comparison estimates weighted cumulative incidence using propensity-score overlap weights, with death and discharge handled as competing events. The archived main propensity-score specification uses a binomial model, centered natural cubic splines for continuous covariates, median imputation with missingness indicators, categorical terms, and the documented rare-level handling. Overlap weights are `1 - PS` for cefepime and `PS` for the comparator; the main archived design does not trim weights.
+
+R1-01 includes separate fixed-weight and PS-refit bootstrap branches and distinguishes fixed original imputation from resample-specific median calculation. R1-11 resets time zero for the 24-hour landmark cohort. R1-12 is a strict-late missing-data sensitivity. Phase 3 R1-13 removes diagnosis indicators without pre-index entry timestamps. Phase 4 R1-14 removes six same-admission infection ICD indicators without confirmed pre-index timestamps while preserving the dose contrast, endpoints, competing-risk rules, follow-up horizons, and bootstrap implementation. R1-14 remains exploratory and does not establish a causal dose-response relationship.
+
+The eICU external evaluation uses hospital-cluster bootstrap intervals. Directional similarity alone is not statistical validation. Statistical results are not distributed with this code archive, and syntax compilation does not verify estimates.

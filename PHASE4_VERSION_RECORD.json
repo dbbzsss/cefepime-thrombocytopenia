@@ -1,0 +1,15 @@
+{
+  "python": "3.11.5",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "patsy": "1.0.3",
+    "statsmodels": "0.15.0",
+    "scipy": "1.15.3",
+    "duckdb": "1.5.3",
+    "openpyxl": "3.0.10"
+  },
+  "analysis_script": "scripts/phase4/R1_14_adjusted_dose.py",
+  "phase4_scope": "R1-14 diagnosis-covariate time-order correction and final release alignment"
+}

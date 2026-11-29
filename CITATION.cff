@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript and the versioned software record when available."
+title: "Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults — analysis code"
+type: software
+version: 1.0.0
+abstract: >-
+  Analytic code supporting comparative platelet safety analyses of cefepime in
+  hospitalized adults using MIMIC-IV and eICU data, including the submitted
+  analysis code and revision sensitivity analyses.
+keywords:
+  - cefepime
+  - thrombocytopenia
+  - MIMIC-IV
+  - eICU
+  - propensity score
+  - competing risks
+authors:
+  - family-names: Liu
+    given-names: Haiyan
+    affiliation: "Department of Hematology, Affiliated Hospital of Nantong University, Nantong, China"
+  - family-names: Shen
+    given-names: Xiangdong
+    affiliation: "Department of Hematology, Affiliated Hospital of Nantong University, Nantong, China"
+  - family-names: Lu
+    given-names: Qin
+    affiliation: "Department of Hematology, Haimen District People's Hospital, Nantong, China"
+    email: 15962882568@163.com

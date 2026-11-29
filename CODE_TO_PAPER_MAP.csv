@@ -1,0 +1,31 @@
+﻿code_path,paper_figure_or_table,mapping_basis
+scripts/original_submission/embedded_scripts/09a_figure1_cohort_architecture.py,Main Figure 1,Original script filename
+scripts/original_submission/embedded_scripts/09b_figure2_clinical_phenotype.py,Main Figure 2,Original script filename
+scripts/original_submission/embedded_scripts/09c_figure3_active_comparator_results.py,Main Figure 3,Original script filename
+scripts/original_submission/embedded_scripts/09d_figure_s2_balance.py,Supplementary Figure S2,Original script filename
+scripts/original_submission/embedded_scripts/09e_figure_s3_sensitivity.py,Supplementary Figure S3,Original script filename
+scripts/original_submission/embedded_scripts/09f_main_tables.py,Main tables,Original script filename
+scripts/original_submission/embedded_scripts/09g_supplementary_tables_s1_s2.py,Supplementary Tables S1-S2,Original script filename
+scripts/original_submission/embedded_scripts/09h_supplementary_tables_s3_s4.py,Supplementary Tables S3-S4,Original script filename
+scripts/phase1/R1_01_*.py,Phase 1 R1-01 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_02_*.py,Phase 1 R1-02 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_03_*.py,Phase 1 R1-03 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_04_*.py,Phase 1 R1-04 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_05_*.py,Phase 1 R1-05 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_06_*.py,Phase 1 R1-06 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_07_*.py,Phase 1 R1-07 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_08_*.py,Phase 1 R1-08 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_09_*.py,Phase 1 R1-09 aggregate results,R1 QA/sensitivity outputs
+scripts/phase1/R1_10_*.py,Phase 1 R1-10 aggregate results,R1 QA/sensitivity outputs
+scripts/phase2/R1_11_*.py,Phase 2 R1-11 aggregate results,R1 QA/sensitivity outputs
+scripts/phase2/R1_12_*.py,Phase 2 R1-12 aggregate results,R1 QA/sensitivity outputs
+scripts/phase2/R1_13_*.py,Phase 2 R1-13 aggregate results,R1 QA/sensitivity outputs
+scripts/phase2/R1_14_*.py,Phase 2 R1-14 aggregate results,R1 QA/sensitivity outputs
+scripts/phase2/R1_15_*.py,Phase 2 R1-15 aggregate results,R1 QA/sensitivity outputs
+scripts/phase3/R1_13_meds_timevarying_corrected.py,Phase 3 corrected R1-13 result,Undated-diagnosis time-order correction
+scripts/phase4/R1_14_adjusted_dose.py,Phase4 R1-14 corrected dose-specific results,Executed Phase4 script; six untimed same-admission diagnosis variables removed
+scripts/phase4/phase2_common.py,Phase4 R1-14 shared computation support,Functions called by the executed Phase4 dose analysis
+original_submission/Supplementary_Core_Analytic_Code.py,Original supplementary core analytic code,Source file included in the final submission package
+scripts/phase2/R1_13_meds_timevarying.py,Historical R1-13 sensitivity; superseded for final results,Retained for provenance; use the Phase3 corrected script for the final R1-13 model
+scripts/phase3/R1_13_meds_timevarying_corrected.py,Corrected R1-13 sensitivity outputs,Removes diagnosis variables without pre-index entry timestamps
+scripts/phase4/R1_14_adjusted_dose.py,Final corrected R1-14 dose analysis,Executed Phase4 script; excludes six untimed same-admission infection diagnoses
