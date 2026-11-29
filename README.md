@@ -39,4 +39,4 @@ Author order and affiliations in [`CITATION.cff`](CITATION.cff) were transcribed
 
 ## License
 
-This code is released under the MIT License. Copyright holders: Haiyan Liu, Xiangdong Shen, and Qin Lu. The license applies to the code and documentation in this repository; it does not grant access to or redistribution rights for MIMIC-IV or eICU data.
+This code is released under the [MIT License](LICENSE). Copyright holders: Haiyan Liu, Xiangdong Shen, and Qin Lu. The license applies to the code and documentation in this repository; it does not grant access to or redistribution rights for MIMIC-IV or eICU data.
