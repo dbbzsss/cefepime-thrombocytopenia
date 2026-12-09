@@ -1,0 +1,3 @@
+"subgroup","threshold","horizon_hours","fixed_initial_cohort_n","recovered_by_horizon_fixed_cohort_n","recovered_by_horizon_fixed_cohort_pct","fully_observable_to_horizon_n","recovered_among_fully_observable_n","recovered_among_fully_observable_pct"
+"all_dechallenge_evaluable",">=100","72","97","43","44.329896907216494","52","32","61.53846153846154"
+"all_dechallenge_evaluable",">=100","168","97","48","49.48453608247423","36","30","83.33333333333333"

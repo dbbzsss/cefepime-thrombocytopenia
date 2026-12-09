@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the manuscript and the versioned software record when available."
+message: "If you use this software, please cite the manuscript and the Zenodo concept DOI. The concept DOI resolves to the latest version."
 title: "Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults — analysis code"
 type: software
-version: 1.1.0
-doi: 10.5281/zenodo.25011646
+version: 1.1.1
+doi: 10.5281/zenodo.24654872
 license: MIT
 abstract: >-
   Analytic code supporting comparative platelet safety analyses of cefepime in
-  hospitalized adults using MIMIC-IV and eICU data, including the submitted
-  analysis code and revision sensitivity analyses.
+  hospitalized adults using MIMIC-IV and eICU. This release includes the final
+  submitted figures and a figure generation code with aggregate inputs.
 keywords:
   - cefepime
   - thrombocytopenia

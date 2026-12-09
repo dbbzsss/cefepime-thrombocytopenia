@@ -14,4 +14,4 @@ R1-01 through R1-10 scripts under `scripts/phase1/` map to their aggregate sensi
 
 Title: “Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults.”
 
-Author order copied from the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu. The first two authors are marked as equal contributors in the manuscript. Corresponding author: Qin Lu. No ORCID or DOI is supplied because none was verified for this code release.
+Author order copied from the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu. The first two authors are marked as equal contributors in the manuscript. Corresponding author: Qin Lu. See `CITATION.cff` for code citation information.
