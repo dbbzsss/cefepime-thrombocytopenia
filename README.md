@@ -31,4 +31,4 @@ The figure code uses the included aggregate data and writes to `publication_figu
 
 ## Citation and license
 
-See `CITATION.cff` and the [Zenodo collection](https://doi.org/10.5281/zenodo.24654872). Code is licensed under MIT. Access to the underlying clinical databases remains subject to their respective data-use agreements.
+Version 1.1.1 DOI: [10.5281/zenodo.25016244](https://doi.org/10.5281/zenodo.25016244). Concept DOI: [10.5281/zenodo.24654872](https://doi.org/10.5281/zenodo.24654872). See `CITATION.cff` for citation metadata. Code is licensed under MIT. Access to the underlying clinical databases remains subject to their respective data-use agreements.
