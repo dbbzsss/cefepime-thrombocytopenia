@@ -1,0 +1,22 @@
+﻿panel,database,stage,arm,n,stage_order
+A,MIMIC-IV,Standalone cefepime cohort,Cefepime,6125,1
+A,MIMIC-IV,Step 2 eligible initiators,Cefepime,6365,2
+A,MIMIC-IV,Step 2 eligible initiators,Piperacillin/tazobactam,3899,2
+A,MIMIC-IV,Step 2 eligible initiators,Meropenem,717,2
+A,MIMIC-IV,Step 2 eligible initiators,Ceftazidime,950,2
+A,MIMIC-IV,Step 4B primary analytic cohort,Cefepime,6362,3
+A,MIMIC-IV,Step 4B primary analytic cohort,Piperacillin/tazobactam,3895,3
+A,MIMIC-IV,Step 4C secondary analytic cohort,Cefepime,6362,4
+A,MIMIC-IV,Step 4C secondary analytic cohort,Ceftazidime,950,4
+B,eICU-CRD,Documented in-unit starts,Cefepime,2180,1
+B,eICU-CRD,Documented in-unit starts,Piperacillin/tazobactam,13512,1
+B,eICU-CRD,ICU-observed eligible starts,Cefepime,1880,2
+B,eICU-CRD,ICU-observed eligible starts,Piperacillin/tazobactam,11178,2
+B,eICU-CRD,Common-treatment hospitals,Cefepime,1812,3
+B,eICU-CRD,Common-treatment hospitals,Piperacillin/tazobactam,3867,3
+B,eICU-CRD,Baseline platelet available,Cefepime,1280,4
+B,eICU-CRD,Baseline platelet available,Piperacillin/tazobactam,3056,4
+B,eICU-CRD,Baseline platelet ≥150,Cefepime,857,5
+B,eICU-CRD,Baseline platelet ≥150,Piperacillin/tazobactam,2125,5
+B,eICU-CRD,Final analytic cohort,Cefepime,836,6
+B,eICU-CRD,Final analytic cohort,Piperacillin/tazobactam,2093,6

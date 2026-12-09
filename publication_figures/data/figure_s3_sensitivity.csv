@@ -1,0 +1,12 @@
+﻿group,analysis,day,risk_ratio,rr_ci_low,rr_ci_high,risk_difference_pp,rd_ci_low_pp,rd_ci_high_pp,source_analysis
+MIMIC-IV: cefepime vs piperacillin/tazobactam,Harmonized strict-phenotype analysis (>24 h–Day 7),7,1.34060432503,1.02614806342,1.75211020643,0.788529270319,0.0699093810226,1.44541721704,strict_lt100_decline50_gt24_168
+MIMIC-IV: cefepime vs piperacillin/tazobactam,Including events during the first 24 h,7,1.20890461134,0.953487813723,1.5198751161,0.637417877667,-0.17568181857,1.40241697467,strict_lt100_decline50_0_168
+MIMIC-IV: cefepime vs ceftazidime,Harmonized strict-phenotype analysis (>24 h–Day 7),7,1.35893652632,0.901799446399,2.26046759535,0.750845799213,-0.284774808409,1.69806737706,strict_lt100_decline50_gt24_168
+MIMIC-IV: cefepime vs ceftazidime,Including events during the first 24 h,7,1.34831573454,0.927721794156,2.17877750627,0.847922233503,-0.237111917908,1.85378567503,strict_lt100_decline50_0_168
+eICU: cefepime vs piperacillin/tazobactam,Primary analysis,7,1.22917347451,0.672158469589,1.99069912132,1.64833958348,-3.2321467542,5.85055725508,main_primary
+eICU: cefepime vs piperacillin/tazobactam,Platelet monitored after 24 h,7,1.22261194792,0.674697857723,1.94169721759,1.69029911372,-3.3820344112,6.0764613358,monitored_gt24_primary
+eICU: cefepime vs piperacillin/tazobactam,Continuous observation through 72 h (Day 3 estimate),3,1.11289962897,0.506317413095,2.06293495537,0.461368231259,-2.83225841842,3.67836736902,continuous_observation_72h_primary
+eICU: cefepime vs piperacillin/tazobactam,One ICU stay per patient,7,1.22125771001,0.670790907985,1.95842092365,1.67021225877,-3.36649076759,6.17130220834,one_stay_per_patient_primary
+eICU: cefepime vs piperacillin/tazobactam,No transfer-gap tolerance,7,1.23569803892,0.677376960504,2.1166386726,1.70226534595,-2.91816030231,6.04735694583,transfer_tolerance_0min
+eICU: cefepime vs piperacillin/tazobactam,Hospitals with ≥5 patients per treatment arm,7,1.22251473747,0.731031445879,2.22781590594,1.61961801515,-2.60498810274,6.68532623592,hospitals_ge5_each_arm
+eICU: cefepime vs piperacillin/tazobactam,Higher-specificity intravenous-medication subset,7,1.1738384304,0,2.29482599493,1.05981044735,-5.94116288697,7.16206700185,higher_specificity_iv_admixture

@@ -1,0 +1,3 @@
+# Supplementary table source map
+
+The final analysis and cohort-building scripts for Supplementary Tables S1–S7 are mapped in `TABLE_SOURCE_MAP.csv`. The executable analysis scripts generate the table values from separately authorized MIMIC-IV/eICU inputs; this public repository does not include those patient-level inputs. A separate workbook-formatting/assembly script for the final R2 workbook was not present in the source packages, so no replacement table-generation logic was invented. The submitted R2 workbook is kept with the manuscript materials and is not redistributed here because its Table S1 contains a small aggregate count (n=7).

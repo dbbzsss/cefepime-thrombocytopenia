@@ -1,20 +1,30 @@
 # Analysis workflow
 
-## Scope
+## Authorized analysis environment
 
-The repository preserves the submitted code and the scripts used for the MIMIC-IV and eICU analyses, with revision analyses grouped by phase. It is a collection of ordered scripts and supporting modules; it is not a turnkey raw-database-to-manuscript pipeline.
+The core MIMIC-IV and eICU pipelines, R1 scripts, and eICU E2 scripts require separately authorized data. Configure paths in `public_config.py` or supported environment variables. Do not put patient-level data, credentials, or private results in this repository.
 
-## Recommended sequence
+## Statistical analysis order
 
-1. Configure authorized MIMIC-IV v3.1 and eICU v2.0 access and separate input/output roots. No patient-level data are supplied.
-2. If rebuilding MIMIC derived inputs, follow `scripts/pipeline/step1_build_four_drug_cohort.py`, `step2_build_clinical_comparability.py`, `step3_build_overlap_ps.py`, and `step4b_build_primary_outcomes.py`. `step5a_build_dechallenge.py` is a separate branch.
-3. Reproduce manuscript figures/tables only after checking the exact inputs expected by each `scripts/original_submission/embedded_scripts/09*` script.
-4. Run Phase 1 R1-01 through R1-10 in numeric order; inspect each analysis-specific QA before continuing.
-5. Run Phase 2 R1-11 through R1-15 in numeric order. For the final R1-13 model use the corrected Phase 3 script; for the final R1-14 dose model use the corrected Phase 4 script. The earlier Phase 2 scripts are retained as historical provenance.
-6. For an eICU raw rebuild, run the E2 cohort builder, model runner, and sensitivity runner in that order. R1-09 is an archived estimate recheck, not the raw cohort builder.
+1. MIMIC-IV pipeline Step 1 → Step 2 → Step 3 → Step 4B. Step 5A is a separate dechallenge branch.
+2. Original manuscript code for the original analysis sequence.
+3. Phase 1 R1-01 through R1-10.
+4. Phase 2 R1-11 through R1-15.
+5. Final corrected sensitivity implementations: Phase 3 R1-13 and Phase 4 R1-14.
+6. eICU E2: cohort builder → model runner → sensitivity runner.
 
-## Execution notes
+Review the QA outputs from each analysis before using its result. Reruns may be computationally intensive. Historical scripts are retained for provenance; use the corrected Phase 3/4 versions for the final R1-13/R1-14 specifications.
 
-Run scripts with the locally authorized Python environment. Preserve the script tree so sibling support modules remain resolvable. Set the repository root on `PYTHONPATH` when needed by `public_config.py`; set data and output locations using the environment variables documented in `public_config.py` and each script. Use a new output directory for each run. Review QA and compare the exact input manifest before interpreting output.
+## Publication figure workflow
 
-Syntax compilation confirms parseability only; it does not prove that each workflow can be executed end-to-end with newly provisioned data.
+The eight final figure files and their aggregate plotting inputs are included under `publication_figures/`. To redraw, set `CEF_R1_FIGURE_DATA` to `publication_figures/data` and set `CEF_R1_FIGURE_OUTPUT` to a separate output directory, then run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File <configured-python-launcher> publication_figures/scripts/render_publication_figures.py
+```
+
+For figure data preparation from frozen aggregate outputs held in the authorized environment, set the source environment variables listed in `publication_figures/README.md` and run `prepare_figure_data.py`. The renderer consumes aggregate CSVs only and performs no statistical fitting. Run `publication_figures/scripts/qa_package.py` after rendering to verify output formats and arithmetic crosswalks.
+
+## Tables
+
+The code sources for Tables S1–S7 are listed in `publication_tables/TABLE_SOURCE_MAP.csv`. Their source analysis scripts run in the statistical workflow above. The final R2 workbook is not bundled because one Table S1 cell contains a small count (n=7); a separate table-formatting/assembly script was not present among the source files.

@@ -1,4 +1,4 @@
-# Versions recorded by historical QA/local execution environment.
+# Versions recorded by historical QA/local execution environments.
 numpy==1.26.4
 pandas==2.3.3
 patsy==1.0.3
@@ -9,4 +9,5 @@ scikit-learn==1.9.0
 joblib==1.6.0
 pyarrow==25.0.1
 matplotlib==3.11.1
+Pillow==9.4.0
 openpyxl==3.0.10

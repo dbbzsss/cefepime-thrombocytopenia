@@ -1,0 +1,149 @@
+﻿comparison,variable,absolute_smd_before,absolute_smd_after,display_name
+MIMIC: cefepime vs piperacillin/tazobactam,ANC_status,0.103899628034,0.000862514992597,Absolute neutrophil count category
+MIMIC: cefepime vs piperacillin/tazobactam,BUN_imp,0.213616331514,0.000493848196847,Blood urea nitrogen
+MIMIC: cefepime vs piperacillin/tazobactam,BUN_missing,0.0471416962468,0.000131449730479,Blood urea nitrogen missing
+MIMIC: cefepime vs piperacillin/tazobactam,ICU_status_at_index,0.155298387402,0.000506677901819,ICU at treatment initiation
+MIMIC: cefepime vs piperacillin/tazobactam,RBC_transfusion_prior24h,0.0412365801225,0.000441511725391,Red blood cell transfusion
+MIMIC: cefepime vs piperacillin/tazobactam,RRT_prior24h,0.0787531426902,0.00150074592331,Renal replacement therapy
+MIMIC: cefepime vs piperacillin/tazobactam,WBC_imp,0.0212240671867,0.0119497287909,White blood cell count
+MIMIC: cefepime vs piperacillin/tazobactam,WBC_missing,0,0,White blood cell count missing
+MIMIC: cefepime vs piperacillin/tazobactam,age_imp,0.214028275467,0.00106246737627,Age
+MIMIC: cefepime vs piperacillin/tazobactam,age_missing,0,0,Age missing
+MIMIC: cefepime vs piperacillin/tazobactam,aminoglycoside_prior24h,0.0545049958982,6.17271576082e-05,Aminoglycoside
+MIMIC: cefepime vs piperacillin/tazobactam,aztreonam_prior24h,0.0498220164788,1.70554885339e-05,Aztreonam
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_CSF,0.129705788211,6.73718701814e-05,Baseline cerebrospinal-fluid culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_abdominal_or_biliary,0.0898289224263,9.7046182521e-05,Baseline abdominal/biliary culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_blood,0.0251828697827,0.00063432801787,Baseline blood culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_other,0.165237424281,0.000749894391734,Other baseline culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_respiratory,0.249214736682,0.000300733287517,Baseline respiratory culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_skin_wound,0.0624730112866,0.000181703284091,Baseline skin/wound culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_culture_urine,0.0234004634217,0.000416008733787,Baseline urine culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_no_culture,0.105180329156,0.000959448887529,No baseline culture
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_platelet_imp,0.125671049695,0.000358018269546,Baseline platelet count
+MIMIC: cefepime vs piperacillin/tazobactam,baseline_platelet_missing,0,0,Baseline platelet missing
+MIMIC: cefepime vs piperacillin/tazobactam,careunit_ps,0.175814240623,0.00157937287681,ICU location
+MIMIC: cefepime vs piperacillin/tazobactam,creatinine_imp,0.0786007512392,0.000136090496933,Creatinine
+MIMIC: cefepime vs piperacillin/tazobactam,creatinine_missing,0.0484668669727,0.00013092123622,Creatinine missing
+MIMIC: cefepime vs piperacillin/tazobactam,cryo_prior24h,0.0250784931288,0.0298018804623,Cryoprecipitate transfusion
+MIMIC: cefepime vs piperacillin/tazobactam,fluoroquinolone_prior24h,0.0176653987735,0.000232476250501,Fluoroquinolone
+MIMIC: cefepime vs piperacillin/tazobactam,hemoglobin_imp,0.116551634833,0.000592831535659,Hemoglobin
+MIMIC: cefepime vs piperacillin/tazobactam,hemoglobin_missing,0.00692103351436,1.552446006e-05,Hemoglobin missing
+MIMIC: cefepime vs piperacillin/tazobactam,heparin_or_LMWH_prior24h,0.0721427878324,4.38675578908e-05,Heparin or LMWH
+MIMIC: cefepime vs piperacillin/tazobactam,hospital_day_at_index_imp,0.157861891899,0.000399414650318,Hospital day at treatment initiation
+MIMIC: cefepime vs piperacillin/tazobactam,hospital_day_at_index_missing,0,0,Hospital day missing
+MIMIC: cefepime vs piperacillin/tazobactam,hospital_service_ps,0.561156145973,0.00175937862052,Hospital service
+MIMIC: cefepime vs piperacillin/tazobactam,index_year_imp,0.188893459024,0.000867165417816,Calendar year
+MIMIC: cefepime vs piperacillin/tazobactam,index_year_missing,0,0,Calendar year missing
+MIMIC: cefepime vs piperacillin/tazobactam,invasive_mechanical_ventilation_prior24h,0.120775437899,0.00122326888768,Mechanical ventilation
+MIMIC: cefepime vs piperacillin/tazobactam,linezolid_prior24h,0.00796107503257,5.58429323233e-05,Linezolid
+MIMIC: cefepime vs piperacillin/tazobactam,metronidazole_prior24h,0.237441822367,0.000422964240633,Metronidazole
+MIMIC: cefepime vs piperacillin/tazobactam,other_systemic_antibiotic_count_prior24h_imp,0.248648512337,0.000852589805315,Number of other systemic antibiotics
+MIMIC: cefepime vs piperacillin/tazobactam,other_systemic_antibiotic_count_prior24h_missing,0,0,Other-antibiotic count missing
+MIMIC: cefepime vs piperacillin/tazobactam,plasma_transfusion_prior24h,0.000553480797273,5.79560377535e-05,Plasma transfusion
+MIMIC: cefepime vs piperacillin/tazobactam,prior_CKD,0.112440460697,0.000435136031373,Chronic kidney disease
+MIMIC: cefepime vs piperacillin/tazobactam,prior_chronic_liver_disease,0.038153991567,0.00119970560469,Chronic liver disease
+MIMIC: cefepime vs piperacillin/tazobactam,prior_chronic_pulmonary_disease,0.137951891409,0.00028319195437,Chronic pulmonary disease
+MIMIC: cefepime vs piperacillin/tazobactam,prior_diabetes,0.106288520323,0.00119125178864,Diabetes
+MIMIC: cefepime vs piperacillin/tazobactam,prior_heart_failure,0.166018258916,0.000635789736602,Heart failure
+MIMIC: cefepime vs piperacillin/tazobactam,prior_hematologic_malignancy,0.0843598611142,0.00383441611849,Hematologic malignancy
+MIMIC: cefepime vs piperacillin/tazobactam,prior_positive_culture,0.111547168086,0.000421327470325,Prior positive culture
+MIMIC: cefepime vs piperacillin/tazobactam,prior_pseudomonas,0.0915656248874,0.000205388271832,Prior Pseudomonas isolation
+MIMIC: cefepime vs piperacillin/tazobactam,prior_solid_malignancy,0.0326943168443,0.00102742701209,Solid malignancy
+MIMIC: cefepime vs piperacillin/tazobactam,prior_solid_organ_transplant,0.000332768152635,9.88205843944e-05,Solid-organ transplant
+MIMIC: cefepime vs piperacillin/tazobactam,prior_stem_cell_transplant_or_BMT,0.0107980317526,2.80655403943e-05,Stem-cell transplant
+MIMIC: cefepime vs piperacillin/tazobactam,race_group_ps,0.0463709962839,0.00102073809136,Race
+MIMIC: cefepime vs piperacillin/tazobactam,sex_ps,0.0323063709475,0.000144851490996,Sex
+MIMIC: cefepime vs piperacillin/tazobactam,vancomycin_prior24h,0.197163607477,0.000652625861123,Vancomycin
+MIMIC: cefepime vs piperacillin/tazobactam,vasopressor_prior24h,0.0734554545461,0.00130975138525,Vasopressor use
+MIMIC: cefepime vs ceftazidime,ANC_status,0.116660826235,0.00377773598229,Absolute neutrophil count category
+MIMIC: cefepime vs ceftazidime,BUN_imp,0.137658316073,1.0254483597e-05,Blood urea nitrogen
+MIMIC: cefepime vs ceftazidime,BUN_missing,0.0792408217221,2.27491207324e-05,Blood urea nitrogen missing
+MIMIC: cefepime vs ceftazidime,ICU_status_at_index,0.0414029600099,4.05223244042e-06,ICU at treatment initiation
+MIMIC: cefepime vs ceftazidime,RBC_transfusion_prior24h,0.039887029201,3.62286399919e-06,Red blood cell transfusion
+MIMIC: cefepime vs ceftazidime,RRT_prior24h,0.0421209656583,1.00834453976e-06,Renal replacement therapy
+MIMIC: cefepime vs ceftazidime,WBC_imp,0.0660777348554,3.14722640126e-05,White blood cell count
+MIMIC: cefepime vs ceftazidime,WBC_missing,0,0,White blood cell count missing
+MIMIC: cefepime vs ceftazidime,age_imp,0.106978775226,2.14451171291e-06,Age
+MIMIC: cefepime vs ceftazidime,age_missing,0,0,Age missing
+MIMIC: cefepime vs ceftazidime,aminoglycoside_prior24h,0.0247907594459,4.61305538502e-06,Aminoglycoside
+MIMIC: cefepime vs ceftazidime,aztreonam_prior24h,0.056605513173,1.63512354814e-05,Aztreonam
+MIMIC: cefepime vs ceftazidime,baseline_culture_CSF,0.00567099233615,1.37554253717e-06,Baseline cerebrospinal-fluid culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_abdominal_or_biliary,0.0156530996348,6.58069293164e-06,Baseline abdominal/biliary culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_blood,0.0571625189737,1.42458924954e-08,Baseline blood culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_other,0.133981446914,1.02513910162e-06,Other baseline culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_respiratory,0.0020895318295,1.09597622475e-07,Baseline respiratory culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_skin_wound,0.0127480567779,3.50460925171e-07,Baseline skin/wound culture
+MIMIC: cefepime vs ceftazidime,baseline_culture_urine,0.0642753822555,1.01150707704e-07,Baseline urine culture
+MIMIC: cefepime vs ceftazidime,baseline_no_culture,0.0498761320649,7.13128510879e-07,No baseline culture
+MIMIC: cefepime vs ceftazidime,baseline_platelet_imp,0.00789572649754,2.10490198302e-05,Baseline platelet count
+MIMIC: cefepime vs ceftazidime,baseline_platelet_missing,0,0,Baseline platelet missing
+MIMIC: cefepime vs ceftazidime,careunit_ps,0.11543161575,0.000434260682675,ICU location
+MIMIC: cefepime vs ceftazidime,creatinine_imp,0.184629196275,2.34221839734e-05,Creatinine
+MIMIC: cefepime vs ceftazidime,creatinine_missing,0.0651202089902,1.57130709113e-05,Creatinine missing
+MIMIC: cefepime vs ceftazidime,cryo_prior24h,0.0250784931288,0.00309115551119,Cryoprecipitate transfusion
+MIMIC: cefepime vs ceftazidime,fluoroquinolone_prior24h,0.00538150736929,1.72490798037e-07,Fluoroquinolone
+MIMIC: cefepime vs ceftazidime,hemoglobin_imp,0.00120574781593,2.70433151696e-07,Hemoglobin
+MIMIC: cefepime vs ceftazidime,hemoglobin_missing,0.0177317786003,0.00323244344383,Hemoglobin missing
+MIMIC: cefepime vs ceftazidime,heparin_or_LMWH_prior24h,0.0907135755868,1.73559101212e-07,Heparin or LMWH
+MIMIC: cefepime vs ceftazidime,hospital_day_at_index_imp,0.0562328387517,0.000160463112954,Hospital day at treatment initiation
+MIMIC: cefepime vs ceftazidime,hospital_day_at_index_missing,0,0,Hospital day missing
+MIMIC: cefepime vs ceftazidime,hospital_service_ps,0.123118059212,1.69102053709e-05,Hospital service
+MIMIC: cefepime vs ceftazidime,index_year_imp,0.0348425075344,6.75754282541e-06,Calendar year
+MIMIC: cefepime vs ceftazidime,index_year_missing,0,0,Calendar year missing
+MIMIC: cefepime vs ceftazidime,invasive_mechanical_ventilation_prior24h,0.0147945180176,5.93663635546e-07,Mechanical ventilation
+MIMIC: cefepime vs ceftazidime,linezolid_prior24h,0.0154618736387,2.54082613246e-06,Linezolid
+MIMIC: cefepime vs ceftazidime,metronidazole_prior24h,0.0109157186046,2.26819297304e-07,Metronidazole
+MIMIC: cefepime vs ceftazidime,other_systemic_antibiotic_count_prior24h_imp,0.160493932332,3.44561717936e-05,Number of other systemic antibiotics
+MIMIC: cefepime vs ceftazidime,other_systemic_antibiotic_count_prior24h_missing,0,0,Other-antibiotic count missing
+MIMIC: cefepime vs ceftazidime,plasma_transfusion_prior24h,0.0202619172613,4.95821810823e-06,Plasma transfusion
+MIMIC: cefepime vs ceftazidime,prior_CKD,0.168419545868,7.05801474945e-07,Chronic kidney disease
+MIMIC: cefepime vs ceftazidime,prior_chronic_liver_disease,0.0321504854959,8.67326090408e-07,Chronic liver disease
+MIMIC: cefepime vs ceftazidime,prior_chronic_pulmonary_disease,0.00669129213704,6.2317018814e-07,Chronic pulmonary disease
+MIMIC: cefepime vs ceftazidime,prior_diabetes,0.10637053255,2.47068855972e-07,Diabetes
+MIMIC: cefepime vs ceftazidime,prior_heart_failure,0.0720982373589,2.07444596376e-07,Heart failure
+MIMIC: cefepime vs ceftazidime,prior_hematologic_malignancy,0.0321016686717,1.21685607932e-06,Hematologic malignancy
+MIMIC: cefepime vs ceftazidime,prior_positive_culture,0.0999643145968,2.25002631569e-07,Prior positive culture
+MIMIC: cefepime vs ceftazidime,prior_pseudomonas,0.198052777112,2.68955412852e-06,Prior Pseudomonas isolation
+MIMIC: cefepime vs ceftazidime,prior_solid_malignancy,0.0133981654106,5.23421302739e-08,Solid malignancy
+MIMIC: cefepime vs ceftazidime,prior_solid_organ_transplant,0.0396884194637,6.95771170003e-07,Solid-organ transplant
+MIMIC: cefepime vs ceftazidime,prior_stem_cell_transplant_or_BMT,0.00145315122891,1.01817052279e-05,Stem-cell transplant
+MIMIC: cefepime vs ceftazidime,race_group_ps,0.100331250763,2.32870528352e-05,Race
+MIMIC: cefepime vs ceftazidime,sex_ps,0.000592568973251,5.94216885193e-08,Sex
+MIMIC: cefepime vs ceftazidime,vancomycin_prior24h,0.236072517417,1.19951421828e-06,Vancomycin
+MIMIC: cefepime vs ceftazidime,vasopressor_prior24h,0.014488033849,1.53266237762e-08,Vasopressor use
+eICU: cefepime vs piperacillin/tazobactam,admission_diagnosis_category,0.141036447707,1.30183266454e-05,Admission diagnosis category
+eICU: cefepime vs piperacillin/tazobactam,age_numeric,0.0779766480635,3.39192568087e-08,Age
+eICU: cefepime vs piperacillin/tazobactam,anc_category,0,0,Absolute neutrophil count category
+eICU: cefepime vs piperacillin/tazobactam,baseline_platelet,0.0434885955081,2.522169563e-07,Baseline platelet count
+eICU: cefepime vs piperacillin/tazobactam,bicarbonate,0.279581217127,3.7976758319e-06,Bicarbonate
+eICU: cefepime vs piperacillin/tazobactam,bilirubin,0.168105181824,1.21966380015e-06,Bilirubin
+eICU: cefepime vs piperacillin/tazobactam,bun,0.0778836672584,4.44616889922e-06,Blood urea nitrogen
+eICU: cefepime vs piperacillin/tazobactam,chronic_kidney_disease,0.0743041435302,2.71507982848e-07,Chronic kidney disease
+eICU: cefepime vs piperacillin/tazobactam,chronic_liver_disease,0.0314313602417,5.57977707998e-06,Chronic liver disease
+eICU: cefepime vs piperacillin/tazobactam,copd,0.0901787394831,2.518619091e-06,Chronic pulmonary disease
+eICU: cefepime vs piperacillin/tazobactam,creatinine,0.0789006939228,1.83653459589e-05,Creatinine
+eICU: cefepime vs piperacillin/tazobactam,diabetes,0.00828021898672,7.95622281822e-07,Diabetes
+eICU: cefepime vs piperacillin/tazobactam,ethnicity,0.245998536936,3.20894627181e-05,Race/ethnicity
+eICU: cefepime vs piperacillin/tazobactam,gender,0.127658225624,1.0699506133e-06,Sex
+eICU: cefepime vs piperacillin/tazobactam,heart_failure,0.133417090024,1.68621012356e-06,Heart failure
+eICU: cefepime vs piperacillin/tazobactam,hematologic_malignancy,0.020226178899,6.25364538124e-06,Hematologic malignancy
+eICU: cefepime vs piperacillin/tazobactam,hemoglobin,0.0594015163996,0.00294295684857,Hemoglobin
+eICU: cefepime vs piperacillin/tazobactam,heparin_lmwh_pre24h,0.106007164799,1.2411213364e-06,Heparin or LMWH
+eICU: cefepime vs piperacillin/tazobactam,history_not_available,0.0232916169609,1.90144575328e-06,Medical history unavailable
+eICU: cefepime vs piperacillin/tazobactam,hospital_day_at_index,0.259636706002,9.77999797764e-07,Hospital day at treatment initiation
+eICU: cefepime vs piperacillin/tazobactam,hospitaldischargeyear,0.331297698311,5.66443120779e-06,Discharge year
+eICU: cefepime vs piperacillin/tazobactam,hospitalid,0.460153056383,0.0101007354091,Hospital
+eICU: cefepime vs piperacillin/tazobactam,lactate,0.156982754205,7.37444878359e-07,Lactate
+eICU: cefepime vs piperacillin/tazobactam,mechanical_ventilation_pre6h,0.0801641727623,8.10896955213e-07,Mechanical ventilation
+eICU: cefepime vs piperacillin/tazobactam,number_other_antibiotics_pre24h,0.246822176754,7.19575854208e-07,Number of other systemic antibiotics
+eICU: cefepime vs piperacillin/tazobactam,other_systemic_antibiotic_pre24h,0.160219207104,5.92568998646e-08,Other systemic antibiotic use
+eICU: cefepime vs piperacillin/tazobactam,rrt_pre6h,0.0154775497162,5.7375181622e-06,Renal replacement therapy
+eICU: cefepime vs piperacillin/tazobactam,solid_malignancy,0.0405143333353,4.54848638698e-07,Solid malignancy
+eICU: cefepime vs piperacillin/tazobactam,specimen_category,0.109060637623,0.00593223522117,Culture specimen category
+eICU: cefepime vs piperacillin/tazobactam,transplant,0.0778839636446,7.24986016147e-06,Transplant
+eICU: cefepime vs piperacillin/tazobactam,unitadmitsource,0.132695059443,0.0147012868268,Admission source
+eICU: cefepime vs piperacillin/tazobactam,unitstaytype,0.145269528445,6.26778675976e-06,ICU stay type
+eICU: cefepime vs piperacillin/tazobactam,unittype,0.175331646978,2.03993285129e-05,ICU type
+eICU: cefepime vs piperacillin/tazobactam,vancomycin_pre24h,0.0445006529978,1.84645375362e-06,Vancomycin
+eICU: cefepime vs piperacillin/tazobactam,vasopressor_pre6h,0.0869617010751,3.06516311971e-06,Vasopressor use
+eICU: cefepime vs piperacillin/tazobactam,wbc,0.0618836289562,0.00474262431235,White blood cell count

@@ -1,0 +1,13 @@
+﻿trajectory_group,n_measured,time_window,median_pct_baseline,iqr_q1_pct_baseline,iqr_q3_pct_baseline
+No observed strict phenotype through Day 7,5790,Baseline,100,100,100
+No observed strict phenotype through Day 7,5526,0–24,98.1202741856,89.9060863022,106.503435777
+No observed strict phenotype through Day 7,5553,24–48,98.6394557823,86.5979381443,111.284046693
+No observed strict phenotype through Day 7,5140,48–72,101.035468596,86.1640539515,118.207485306
+No observed strict phenotype through Day 7,4844,72–120,104.874961168,86.4669395306,126.802162757
+No observed strict phenotype through Day 7,2958,120–168,108.47304635,86.2286296971,137.612760554
+Strict phenotype by Day 7,193,Baseline,100,100,100
+Strict phenotype by Day 7,191,0–24,82.7160493827,72.0713563484,93.5501435501
+Strict phenotype by Day 7,191,24–48,62.1118012422,50.8819573764,75.8440788066
+Strict phenotype by Day 7,180,48–72,49.539822375,38.4317835366,64.5212765957
+Strict phenotype by Day 7,176,72–120,46.2286306086,33.4835737179,54.9674015878
+Strict phenotype by Day 7,130,120–168,43.0897838019,31.3942937526,55.1136363636

@@ -1,17 +1,16 @@
 # -*- coding: utf-8 -*-
 """
-Electronic Supplementary Material 5
+Original analysis source-code bundle
 
 Supplementary Code for:
-Cefepime-Associated Treatment-Emergent Thrombocytopenia in Hospitalised Adults:
-Active-Comparator Analyses and Multicentre External Evaluation
+Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults
 
 This single Python file is a source-code bundle containing the exact finalized
 core analysis scripts supplied with the manuscript. It does not contain
 MIMIC-IV or eICU patient-level data, credentials, or access tokens.
 
 The embedded scripts retain their original file names. To reconstruct them, run:
-    python ESM_5_Supplementary_Code.py --export
+    python Supplementary_Core_Analytic_Code.py --export
 
 Local data paths in the embedded scripts are generic placeholders and must be
 adapted to an authorized MIMIC-IV/eICU environment.

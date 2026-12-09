@@ -15,7 +15,7 @@
     }
   ],
   "description": "Analytic code supporting the manuscript: Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults. Includes original analyses and executed revision sensitivity analyses for MIMIC-IV v3.1 and eICU v2.0. The underlying patient-level data are not included and remain governed by PhysioNet data-use agreements.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "mit",
   "access_right": "open",
   "upload_type": "software",

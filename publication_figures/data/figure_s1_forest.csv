@@ -1,0 +1,17 @@
+﻿variable,display_name,model_specification,or,ci_lower,ci_upper,p_value,p_nonlinearity
+age_per10,Age,"Restricted cubic spline, 4 df",,,,0.00337726748762,0.0239920672535
+male,Male sex,Adjusted odds ratio,0.821134752777,0.621308846587,1.0852288454,0.166015454847,
+baseline_platelet_per50,"Baseline platelet count, per 50 ×10⁹/L",Adjusted odds ratio,0.608095165508,0.542546649231,0.681563015528,1.25345908149e-17,
+log2_creatinine,Creatinine,"Restricted cubic spline, 4 df",,,,4.63629356886e-08,0.00314922513586
+RRT_before_or_at_index,Renal replacement therapy,Adjusted odds ratio,1.12577663998,0.633963991203,1.99912465172,0.68593624858,
+chronic_liver_disease,Chronic liver disease,Adjusted odds ratio,2.45397060713,1.79535024743,3.35420442295,1.7990672177e-08,
+solid_malignancy,Solid malignancy,Adjusted odds ratio,1.51243594392,1.05254032561,2.17327776313,0.0252956639305,
+hematologic_malignancy,Hematologic malignancy,Adjusted odds ratio,2.99912397316,1.82440901863,4.93022371328,1.48538256052e-05,
+ICU_status_at_index,ICU at cefepime initiation,Adjusted odds ratio,3.11226545236,2.1741600493,4.45514406774,5.51822888053e-10,
+vasopressor_use_prior24h,Vasopressor use,Adjusted odds ratio,1.59592864719,1.10746753326,2.29983107445,0.0121566651617,
+mechanical_ventilation_prior24h,Mechanical ventilation,Adjusted odds ratio,0.79359773544,0.55029317075,1.14447607052,0.215871450572,
+wbc_per5,White blood cell count,"Restricted cubic spline, 4 df",,,,2.69520353393e-07,1.12909015595e-05
+RBC_transfusion_preindex24h,Red blood cell transfusion,Adjusted odds ratio,1.45142542869,0.821896702241,2.56313934501,0.199143982323,
+vancomycin_minus24_plus24h,Vancomycin,Adjusted odds ratio,1.00108155786,0.699115677162,1.43347419924,0.995291420193,
+heparin_or_lmwh_minus24_plus24h,Heparin or LMWH,Adjusted odds ratio,0.982110249907,0.705538870499,1.36709766577,0.914808213423,
+linezolid_minus24_plus24h,Linezolid,Adjusted odds ratio,1.8162525848,0.737525989493,4.47275553512,0.194331545768,

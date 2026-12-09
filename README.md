@@ -1,42 +1,45 @@
 # Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults
 
-Reproducible analytic code for comparative platelet safety analyses of cefepime using MIMIC-IV and eICU databases.
+Reproducible analytic code for comparative platelet safety analyses of cefepime using MIMIC-IV and eICU.
 
-This repository contains the original submitted analysis code and the executed revision analyses associated with the manuscript **“Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults.”** The code covers MIMIC-IV v3.1 and the eICU Collaborative Research Database v2.0.
+This repository contains the submitted core analysis code, executed R1-01 through R1-15 analyses, the Phase 3 time-order correction for R1-13, the Phase 4 dose-specific correction for R1-14, the eICU E2 analyses, and the final publication figure scripts with disclosure-reviewed aggregate plot inputs.
 
 ## Data access and privacy
 
-MIMIC-IV and eICU data are not included. Access requires the applicable PhysioNet credentialing, training, data-use agreement, and institutional approvals. The repository contains no patient-level records, identifiers, database credentials, or analysis-result datasets. Derived analytic inputs must remain in an authorized environment and cannot be redistributed with this code.
+Analyses use MIMIC-IV v3.1 and the eICU Collaborative Research Database v2.0. Access requires the applicable PhysioNet credentialing, training, data-use agreement, and institutional approvals. Patient-level data, identifiers, credentials, and raw database files are not included. Any patient-level analysis must run only in an authorized local environment. The bundled figure CSVs are group-level plotting summaries; no patient-specific event times or row-level identifiers are present.
 
-## What this code does
+## Repository contents
 
-The repository includes the submitted core analytic script and its figure/table scripts, the executed R1-01 through R1-15 supplementary analyses, the time-order-corrected Phase 3 R1-13 code, the final Phase 4 R1-14 dose-specific PS correction, MIMIC-IV cohort/outcome builders, and eICU E2 cohort and evaluation scripts. Historical code is retained where needed to document the analysis sequence; the corrected Phase 3 and Phase 4 scripts are identified as the current versions for those analyses.
+- `original_submission/` and `scripts/original_submission/embedded_scripts/`: submitted core code and its embedded cohort, outcome, figure, and table scripts.
+- `scripts/pipeline/`: MIMIC-IV cohort, clinical comparability, overlap PS, primary outcome, and dechallenge builders.
+- `scripts/phase1/`, `scripts/phase2/`, `scripts/phase3/`, and `scripts/phase4/`: executed R1-01–R1-15 analyses and the final corrected R1-13/R1-14 implementations.
+- `scripts/eicu/`: eICU E2 cohort and evaluation scripts.
+- `publication_figures/`: eight final figures in PDF, EPS, 600-dpi TIFF, and PNG, plus rendering code, 15 disclosure-reviewed aggregate plotting inputs, captions, source hashes, mapping, and QA.
+- `publication_tables/TABLE_SOURCE_MAP.csv`: mapping from each of Supplementary Tables S1–S7 to its analysis-generation scripts.
+- `docs/`: analysis order, data requirements, statistical methods, source mapping, and release QA.
 
-This repository is **not represented as a one-command reproduction from raw databases to every manuscript result**. The analyses require separately authorized raw data or frozen derived inputs, run in the documented order, with analysis-specific outputs and QA reviewed at each step. The syntax checks reported for this release do not establish a fresh end-to-end statistical reproduction.
+The final R2 Supplementary Tables workbook is not included: its Table S1 contains a small aggregate count (n=7). The table analysis code and source mapping remain in the repository. No independent formatter for the final R2 workbook was present in the source package, so no replacement table-assembly logic was invented.
 
-## Software and dependencies
+## Software
 
-The final Phase 4 environment record identifies Python 3.11.5. Dependency pins are listed in [`requirements.txt`](requirements.txt); the recorded runtime package versions are summarized in [`PHASE4_VERSION_RECORD.json`](PHASE4_VERSION_RECORD.json). Version records reflect the execution environments recorded for the analyses and are not a guarantee that every script has been rerun in a newly provisioned environment.
+The analysis release records Python 3.11.5 and pinned package versions in `requirements.txt` and `PHASE4_VERSION_RECORD.json`. The publication figure QA was run with Python 3.11.5, NumPy 1.26.4, pandas 2.3.3, Matplotlib 3.11.1, and Pillow 9.4.0. Historical version records describe the environments used for prior analyses; they do not guarantee a new end-to-end run in a freshly provisioned environment.
 
 ## Analysis order
 
-1. Prepare the authorized MIMIC-IV/eICU environment and set the required paths as environment variables; never edit the scripts to embed local absolute paths.
-2. For the MIMIC-IV pipeline, build the four-drug new-user cohort, clinical comparability data, propensity-score overlap data, and primary outcome data with `scripts/pipeline/step1_build_four_drug_cohort.py` through `step4b_build_primary_outcomes.py`. Dechallenge generation in `step5a_build_dechallenge.py` is a separate branch.
-3. Run the original manuscript scripts under `scripts/original_submission/embedded_scripts/` for the figures and tables identified in the mapping file.
-4. Run Phase 1 R1-01 through R1-10 in numeric order, then Phase 2 R1-11 through R1-15 in numeric order.
-5. For the final time-order-clean R1-13 sensitivity, use `scripts/phase3/R1_13_meds_timevarying_corrected.py`; the Phase 2 R1-13 script is historical. For final dose-specific R1-14 results, use `scripts/phase4/R1_14_adjusted_dose.py`; the Phase 2 R1-14 script is historical.
-6. For eICU E2, run the cohort builder, model runner, then sensitivity runner under `scripts/eicu/`.
+1. Configure authorized local data and output paths using `public_config.py` or the documented environment variables. Keep new outputs separate from frozen inputs.
+2. Build the MIMIC-IV cohort with pipeline Step 1 → Step 2 → Step 3 → Step 4B. Step 5A dechallenge is a separate branch.
+3. Run the original manuscript scripts under `scripts/original_submission/embedded_scripts/` for the original estimands and outputs documented in `CODE_TO_PAPER_MAP.csv`.
+4. Run Phase 1 R1-01 through R1-10, followed by Phase 2 R1-11 through R1-15, in numeric order.
+5. Use `scripts/phase3/R1_13_meds_timevarying_corrected.py` for the final timestamp-restricted R1-13 sensitivity and `scripts/phase4/R1_14_adjusted_dose.py` for the final dose-specific R1-14 analysis. The earlier Phase 2 implementations are retained as historical versions.
+6. For eICU E2 raw rebuilding, run the cohort builder, model runner, and sensitivity runner under `scripts/eicu/` in that order.
+7. To redraw the eight figures from the bundled summaries, set `CEF_R1_FIGURE_DATA=publication_figures/data` and `CEF_R1_FIGURE_OUTPUT` to a separate writable path, then run `publication_figures/scripts/render_publication_figures.py`. The rendering script does not refit statistical models. The optional `prepare_figure_data.py` reads only frozen aggregate CSV outputs available in the authorized environment.
 
-See [`docs/analysis_workflow.md`](docs/analysis_workflow.md) for execution notes and [`docs/data_requirements.md`](docs/data_requirements.md) for input families and expected fields. Outputs must be written to a separate authorized output directory; do not overwrite frozen inputs or historical results.
+See `docs/analysis_workflow.md` for execution details and `docs/data_requirements.md` for expected fields. The repository does not claim one-command reproduction from raw databases to every manuscript result; follow script-level QA and provenance requirements.
 
-## Methods and manuscript mapping
+## Statistical methods and output mapping
 
-The primary MIMIC-IV comparison uses propensity-score overlap weighting and competing-risk cumulative incidence. Bootstrap branches and sensitivity estimands are described in [`docs/statistical_methods.md`](docs/statistical_methods.md). Original figure/table script mappings and the R1 aggregate-analysis relationships are documented in [`docs/manuscript_output_mapping.md`](docs/manuscript_output_mapping.md) and `CODE_TO_PAPER_MAP.csv`.
+The main MIMIC-IV comparison uses propensity-score overlap weighting and competing-risk cumulative incidence. Bootstrap branches, imputation rules, landmark estimands, and exploratory analyses are described in `docs/statistical_methods.md`. Figure-to-source status, including inferred supplementary numbering where applicable, is documented in `publication_figures/FIGURE_MANUSCRIPT_MAPPING.csv`. Supplementary Table S1–S7 analysis sources are listed in `publication_tables/TABLE_SOURCE_MAP.csv`.
 
-## How to cite
+## Citation and license
 
-Author order and affiliations in [`CITATION.cff`](CITATION.cff) were transcribed from the final submission manuscript. The corresponding-author email is included there as listed in that manuscript. No ORCID or DOI has been added because none was verified for this code release. A version-specific software DOI can only be added after a real Zenodo record is created.
-
-## License
-
-This code is released under the [MIT License](LICENSE). Copyright holders: Haiyan Liu, Xiangdong Shen, and Qin Lu. The license applies to the code and documentation in this repository; it does not grant access to or redistribution rights for MIMIC-IV or eICU data.
+Cite this code release using `CITATION.cff` and the version-specific DOI [10.5281/zenodo.25011646](https://doi.org/10.5281/zenodo.25011646) (reserved for v1.1.0; registration follows publication). Author names and order in the citation file follow the final manuscript; no ORCID has been added without source evidence. The code and documentation are released under the MIT License. This license does not grant access to or redistribution rights for MIMIC-IV or eICU.

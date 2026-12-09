@@ -29,3 +29,7 @@ original_submission/Supplementary_Core_Analytic_Code.py,Original supplementary c
 scripts/phase2/R1_13_meds_timevarying.py,Historical R1-13 sensitivity; superseded for final results,Retained for provenance; use the Phase3 corrected script for the final R1-13 model
 scripts/phase3/R1_13_meds_timevarying_corrected.py,Corrected R1-13 sensitivity outputs,Removes diagnosis variables without pre-index entry timestamps
 scripts/phase4/R1_14_adjusted_dose.py,Final corrected R1-14 dose analysis,Executed Phase4 script; excludes six untimed same-admission infection diagnoses
+publication_figures/scripts/prepare_figure_data.py,Figures 1-3 and Supplementary Figures S1-S5,Final figure package source preparation; reads only frozen aggregate CSVs; per-panel status in publication_figures/FIGURE_MANUSCRIPT_MAPPING.csv
+publication_figures/scripts/render_publication_figures.py,Final eight figures: Figures 1-3 and Supplementary Figures S1-S5,Final figure package rendering code; no statistical model refitting
+publication_figures/data/*.csv,Figures 1-3 and Supplementary Figures S1-S5,Fifteen aggregate plotting inputs with provenance and disclosure QA
+publication_tables/TABLE_SOURCE_MAP.csv,Supplementary Tables S1-S7,"Maps final table content to executed original, R1, Phase 3, Phase 4, and eICU analysis scripts"

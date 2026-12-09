@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the manuscript and the versioned software record when available."
 title: "Platelet phenotype definition influences comparative safety estimates for cefepime in hospitalized adults — analysis code"
 type: software
-version: 1.0.0
+version: 1.1.0
+doi: 10.5281/zenodo.25011646
 license: MIT
 abstract: >-
   Analytic code supporting comparative platelet safety analyses of cefepime in

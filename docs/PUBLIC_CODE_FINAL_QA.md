@@ -1,32 +1,26 @@
-# Public code release QA
+# Public Code Final QA — v1.1.0
 
-Status: **pre-release QA for the requested public repository; GitHub Release and Zenodo DOI are pending**.
+## Scope
 
-## Source and completeness
+The release updates manuscript metadata, includes the final figure rendering code and disclosure-reviewed aggregate plotting inputs, and preserves historical analysis scripts. No patient-level analysis was rerun and no statistical model logic was edited. Zenodo has reserved 10.5281/zenodo.25011646 for v1.1.0; the DOI will register when the draft is published.
 
-- Source: `Scientific_Reports_R1_Final_Correction_Results.zip`, using the embedded latest Public Code ZIP verified against the final reproducibility manifest.
-- Phase 4 Public Code ZIP SHA-256: `05308120aa2271ae93fa8d26c4796265f32aebbcc1dc34d72996ad089ac78109`.
-- Source code provenance file hashes verified: 53.
-- Required original manuscript, R1-01–R1-15, corrected Phase 3 R1-13, corrected Phase 4 R1-14, MIMIC pipeline, and eICU E2 files present.
-- Python files syntax-compiled with Python AST/compile checks: 54; failures: 0.
+## Checks
 
-## Security and data
+| Check | Status | Evidence |
+|---|---|---|
+| required_code_and_maps | PASS | all required R1, phase-correction, figure, and table-map files present |
+| official_title | PASS | official manuscript title present in README, citation, Zenodo metadata, and core script |
+| reserved_version_doi | PASS | v1.1.0 DOI 10.5281/zenodo.25011646 is reserved in Zenodo and recorded in README/CITATION.cff |
+| python_syntax | PASS | 57 Python files compiled with compile(); no scripts executed |
+| restricted_or_archive_files | PASS | no raw database, patient-level, workbook, or nested archive files |
+| csv_identifier_headers | PASS | no patient or encounter identifier columns in release CSV files |
+| personal_paths | PASS | no user-specific or absolute source paths found |
+| credential_scan | PASS | no credential-like literals found |
+| figure_exports | PASS | 32 output files across expected vector and raster formats |
+| figure_source_manifest | PASS | all listed frozen figure assets match byte sizes and SHA-256 |
+| analysis_logic_preservation | PASS | 52 prior analysis scripts preserved byte-for-byte; core bundle AST unchanged after title/header docstring; 3 final figure scripts included |
+| supplementary_table_mapping | PASS | S1-S7 each mapped to source analysis scripts; patient-count workbook omitted after n=7 disclosure check |
 
-- Patient-level/database file formats: 0.
-- Patient/admission/stay identifier columns in CSV files: 0.
-- Personal absolute paths detected: 0.
-- Credential/token patterns detected: 0.
-- `.gitignore` covers database extracts, patient-level files, local credentials, caches, outputs, and temporary logs while retaining required code and mapping CSVs.
-- Review comments, reviewer correspondence, analysis-result datasets, and database credentials are not included.
+## Limits
 
-## Metadata and limits
-
-- README title, data versions, execution order, access restrictions, and “not one-command end-to-end reproduction” limitation checked.
-- Citation authors and order were checked against the final submission manuscript: Haiyan Liu, Xiangdong Shen, Qin Lu; no ORCID was invented. The manuscript-listed corresponding-author email is included in CITATION.cff and `.zenodo.json` as specified for this repository.
-- The user confirmed that all authors/rights holders agree to public code distribution under the MIT License. The standard MIT text is included in `LICENSE`, `CITATION.cff` uses SPDX identifier `MIT`, and `.zenodo.json` uses Zenodo's lowercase license identifier `mit`. No DOI is prefilled.
-- GitHub CLI 2.106.0 is installed and `gh auth status` verified account `dbbzsss`. The repository is https://github.com/dbbzsss/cefepime-thrombocytopenia; all 72 tracked files are on `main`, and the pushed branch was verified to match local `main`. No force-push was used. Live repository visibility and release/Zenodo status are recorded in the external release report.
-- Syntax checks and code/file scans do not demonstrate end-to-end statistical reproduction.
-
-## Repository formatting
-
-- Text line endings were normalized to LF for Git consistency. Three shared `phase2_common.py` files also had only their final extra blank line removed. All 53 provenance-listed Python files have AST-equivalent content to the Phase 4 source after these formatting-only changes; statistical and analysis logic was not edited. `public_config.py` is covered by the repository file manifest.
+Python syntax compilation does not establish end-to-end statistical reproducibility. Figure assets were taken from the final frozen figure package and were not regenerated in this release-validation step. The final R2 supplementary workbook is excluded because the disclosure scan found an aggregate cell count of 7; analysis scripts and S1-S7 source mapping remain included.
